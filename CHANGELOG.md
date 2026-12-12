@@ -6,6 +6,12 @@ Versions follow Semantic Versioning. All releases below are previews, not a
 certification of accounting correctness or desktop compatibility. Historical
 milestones are first published on 2026-10-26; their original commits are retained.
 
+## Unreleased
+
+Launch materials only: skills, helper programs and record formats are unchanged.
+
+- **Videos moved to the author's channels.** The English walkthrough is now https://youtu.be/RQgjXzsnpFw on @ilyafedotov-en and the Russian one https://youtu.be/m3wRKJi8hS8 on @ilyafedotov-ops; the product channel @GermanBusinessKit is being retired. The German walkthrough was not moved and is retired with that channel; its file stays in `presentation/video/`. `presentation/README.md` and the YouTube upload texts point to the new videos; earlier changelog entries, validation records and the already posted LinkedIn texts keep the old links.
+
 ## 0.14.0-preview.2
 
 A launch-materials release: skills, helper programs and record formats are unchanged from 0.14.0-preview.1.
