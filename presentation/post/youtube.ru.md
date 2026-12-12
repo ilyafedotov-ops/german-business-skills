@@ -17,8 +17,7 @@ German Business Kit: AI-скиллы для самозанятых в Герма
 В видео три настоящих вопроса, каждый задан по-русски в новом сеансе с выпущенным набором (0.14.0-preview.1): переводчик из Берлина (Freiberufler или Gewerbe?), веб-дизайнер из Гамбурга (освобождение малого бизнеса от НДС, Kleinunternehmerregelung) и фотограф из Мюнхена (снижение авансовых платежей). Вы видите настоящие ответы, в сокращении, с официальными источниками, которые были открыты. Люди вымышлены, ответы настоящие.
 
 🔗 Репозиторий, установка и руководство: https://github.com/ilyafedotov-ops/german-business-skills
-🇬🇧 English version: https://youtu.be/TUkzD0C6qio
-🇩🇪 Deutsche Version: https://youtu.be/rY_VdGS7mPs
+🇬🇧 English version: https://youtu.be/RQgjXzsnpFw
 
 Главы
 0:00 Проблема: бумаги

@@ -30,12 +30,16 @@ ignored by Git. German and Russian files end in `-de` and `-ru`.
 
 ## Published
 
-- YouTube channel [German Business Kit (@GermanBusinessKit)](https://www.youtube.com/@GermanBusinessKit)
-  with the walkthrough [https://youtu.be/TUkzD0C6qio](https://youtu.be/TUkzD0C6qio)
-  (public since 25 November 2026, English captions from `video/german-business-kit-youtube.srt`).
-- German walkthrough [https://youtu.be/rY_VdGS7mPs](https://youtu.be/rY_VdGS7mPs) and Russian walkthrough
-  [https://youtu.be/sVlPgHtQ6zg](https://youtu.be/sVlPgHtQ6zg) (public since 25 November 2026, captions from
-  `video/german-business-kit-youtube-de.srt` and `-ru.srt`). The three descriptions link each other.
+- English walkthrough [https://youtu.be/RQgjXzsnpFw](https://youtu.be/RQgjXzsnpFw) on the author's
+  English channel [Ilya Fedotov (@ilyafedotov-en)](https://www.youtube.com/@ilyafedotov-en)
+  (public since 10 December 2026, English captions from `video/german-business-kit-youtube.srt`).
+- Russian walkthrough [https://youtu.be/m3wRKJi8hS8](https://youtu.be/m3wRKJi8hS8) on the author's
+  Russian channel [Ilya Fedotov (@ilyafedotov-ops)](https://www.youtube.com/@ilyafedotov-ops)
+  (public since 12 December 2026, Russian captions from `video/german-business-kit-youtube-ru.srt`).
+  The two descriptions link each other.
+- The German walkthrough was retired with the former product channel @GermanBusinessKit and is no
+  longer on YouTube; its file stays in `video/` (`german-business-kit-youtube-de.mp4`, rebuilt locally).
+  The walkthroughs first went out on that channel on 25 November 2026.
 - The LinkedIn posts in `post/linkedin-post.md` link the walkthrough in their language, the slides as PDF and the repository.
 
 ## What the videos show

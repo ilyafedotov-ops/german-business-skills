@@ -29,12 +29,16 @@
 
 ## Опубликовано
 
-- Канал YouTube [German Business Kit (@GermanBusinessKit)](https://www.youtube.com/@GermanBusinessKit)
-  с обзором [https://youtu.be/TUkzD0C6qio](https://youtu.be/TUkzD0C6qio)
-  (публичный с 25 ноября 2026 года, английские субтитры из `video/german-business-kit-youtube.srt`).
-- Немецкий обзор [https://youtu.be/rY_VdGS7mPs](https://youtu.be/rY_VdGS7mPs) и русский обзор
-  [https://youtu.be/sVlPgHtQ6zg](https://youtu.be/sVlPgHtQ6zg) (публичные с 25 ноября 2026 года, субтитры из
-  `video/german-business-kit-youtube-de.srt` и `-ru.srt`). Описания всех трёх видео ссылаются друг на друга.
+- Английский обзор [https://youtu.be/RQgjXzsnpFw](https://youtu.be/RQgjXzsnpFw) на английском канале
+  автора [Ilya Fedotov (@ilyafedotov-en)](https://www.youtube.com/@ilyafedotov-en)
+  (публичный с 10 декабря 2026 года, английские субтитры из `video/german-business-kit-youtube.srt`).
+- Русский обзор [https://youtu.be/m3wRKJi8hS8](https://youtu.be/m3wRKJi8hS8) на русском канале
+  автора [Ilya Fedotov (@ilyafedotov-ops)](https://www.youtube.com/@ilyafedotov-ops)
+  (публичный с 12 декабря 2026 года, русские субтитры из `video/german-business-kit-youtube-ru.srt`).
+  Описания обоих видео ссылаются друг на друга.
+- Немецкий обзор снят с публикации вместе с прежним каналом продукта @GermanBusinessKit и больше не
+  доступен на YouTube; файл остаётся в `video/` (`german-business-kit-youtube-de.mp4`, собирается локально).
+  Впервые обзоры вышли на том канале 25 ноября 2026 года.
 - Посты LinkedIn в `post/linkedin-post.md` ссылаются на обзор на своём языке, слайды в PDF и репозиторий.
 
 ## Что показывают видео
