@@ -33,7 +33,7 @@
   автора [Ilya Fedotov (@ilyafedotov-en)](https://www.youtube.com/@ilyafedotov-en)
   (публичный с 10 декабря 2026 года, английские субтитры из `video/german-business-kit-youtube.srt`).
 - Русский обзор [https://youtu.be/m3wRKJi8hS8](https://youtu.be/m3wRKJi8hS8) на русском канале
-  автора [Ilya Fedotov (@ilyafedotov-ops)](https://www.youtube.com/@ilyafedotov-ops)
+  автора [Ilya Fedotov (@ilyafedotov-ru)](https://www.youtube.com/@ilyafedotov-ru)
   (публичный с 12 декабря 2026 года, русские субтитры из `video/german-business-kit-youtube-ru.srt`).
   Описания обоих видео ссылаются друг на друга.
 - Немецкий обзор снят с публикации вместе с прежним каналом продукта @GermanBusinessKit и больше не

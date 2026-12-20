@@ -34,7 +34,7 @@ ignored by Git. German and Russian files end in `-de` and `-ru`.
   English channel [Ilya Fedotov (@ilyafedotov-en)](https://www.youtube.com/@ilyafedotov-en)
   (public since 10 December 2026, English captions from `video/german-business-kit-youtube.srt`).
 - Russian walkthrough [https://youtu.be/m3wRKJi8hS8](https://youtu.be/m3wRKJi8hS8) on the author's
-  Russian channel [Ilya Fedotov (@ilyafedotov-ops)](https://www.youtube.com/@ilyafedotov-ops)
+  Russian channel [Ilya Fedotov (@ilyafedotov-ru)](https://www.youtube.com/@ilyafedotov-ru)
   (public since 12 December 2026, Russian captions from `video/german-business-kit-youtube-ru.srt`).
   The two descriptions link each other.
 - The German walkthrough was retired with the former product channel @GermanBusinessKit and is no
